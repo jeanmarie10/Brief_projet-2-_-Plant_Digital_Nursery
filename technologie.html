@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outils technologiques &amp; Variétés — Plant Digital Nursery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="banniere-technologies">
+    <img src="./image/technologie_agricole.jpg" alt="Technologies agricoles" class="image-fond-banniere">
+    <div class="voile-banniere"></div>
+    <div class="conteneur-banniere-technologies">
+      <nav class="barre-navigation">
+          <img src="./image/logo.png" alt="Logo Plant Digital Nursery" class="image-logo">
+        <ul class="liens-nav">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./menu.html">Menu</a></li>
+          <li><a href="./index.html#apropos">À propos</a></li>
+          <li><a href="./index.html#varietes">Variétés</a></li>
+          <li><a href="technologies.html" class="actif">Technologies</a></li>
+        </ul>
+      </nav>
+      <div class="bas-banniere-menu">
+        <div class="pilules-gauche">
+          <div class="pilule-verre-menu">Agriculture 4.0</div>
+          <div class="pilule-verre-menu">Outils &amp; Variétés</div>
+        </div>
+        <a href="./index.html" class="bouton-retour-menu">Retour à l'accueil</a>
+      </div>
+    </div>
+  </header>
+  <section class="section-outils">
+    <div class="conteneur">
+      <div class="entete-outils">
+        <div class="pastille-creme">Technologies agricoles</div>
+        <h1>Les outils technologiques de la pépinière</h1>
+        <p>Des équipements intelligents pour suivre la croissance des plants, économiser l'eau et prévenir les maladies.</p>
+      </div>
+      <div class="grille-outils">
+        <article class="carte-outil">
+          <div class="cadre-image-outil">
+            <img src="../image/drone.jpg" alt="Drone agricole de surveillance">
+          </div>
+          <div class="contenu-carte-outil">
+            <h2>Drone multispectral</h2>
+            <p>Cartographie des parcelles, détection précoce du stress hydrique et suivi sanitaire des cultures.</p>
+          </div>
+        </article>
+        <article class="carte-outil">
+          <div class="cadre-image-outil">
+            <img src="../image/capteurs.jpg" alt="Capteur d'humidité et de pH du sol">
+          </div>
+          <div class="contenu-carte-outil">
+            <h2>Capteur de sol IoT</h2>
+            <p>Mesure en continu de l'humidité, du pH (5,5–6,8) et de la température du substrat en alvéoles.</p>
+          </div>
+        </article>
+        <article class="carte-outil">
+          <div class="cadre-image-outil">
+            <img src="../image/station.jpg" alt="Station météo connectée">
+          </div>
+          <div class="contenu-carte-outil">
+            <h2>Station météo connectée</h2>
+            <p>Enregistrement de la température ambiante, de l'hygrométrie et de l'ensoleillement sous ombrière.</p>
+          </div>
+        </article>
+        <article class="carte-outil">
+          <div class="cadre-image-outil">
+            <img src="../image/irrigation_intelligence.jpg" alt="Système d'irrigation automatisé">
+          </div>
+          <div class="contenu-carte-outil">
+            <h2>Irrigation automatisée</h2>
+            <p>Déclenchement automatique du goutte-à-goutte selon les seuils envoyés par les capteurs.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section-gestion-varietes">
+    <div class="conteneur">
+      <div class="entete-gestion">
+        <div class="pastille-sombre">Manipulation du DOM</div>
+        <h2>Registre interactif des variétés de piment</h2>
+        <p>Ajoutez une nouvelle variété via le formulaire pour la voir apparaître instantanément dans le tableau.</p>
+      </div>
+      <div class="grille-gestion-varietes">
+        <div class="carte-formulaire">
+          <h3>Ajouter une variété</h3>
+          <form id="formulaire-variete" class="formulaire-variete">
+            <div class="groupe-champ">
+              <label for="champ-nom">Nom de la variété</label>
+              <input type="text" id="champ-nom" placeholder="Ex : Piment Cayenne" required>
+            </div>
+            <div class="groupe-champ">
+              <label for="champ-intensite">Intensité / Force</label>
+              <select id="champ-intensite" required>
+                <option value="Très fort">Très fort</option>
+                <option value="Fort">Fort</option>
+                <option value="Moyen">Moyen</option>
+                <option value="Doux">Doux</option>
+              </select>
+            </div>
+            <div class="groupe-champ">
+              <label for="champ-germination">Durée de germination (jours)</label>
+              <input type="number" id="champ-germination" min="1" max="60" placeholder="Ex : 8" required>
+            </div>
+            <div class="groupe-champ">
+              <label for="champ-temperature">Température idéale</label>
+              <input type="text" id="champ-temperature" placeholder="Ex : 25–28 °C" required>
+            </div>
+            <div class="groupe-champ">
+              <label for="champ-image">Chemin de l'image (optionnel)</label>
+              <input type="text" id="champ-image" placeholder="Ex : images/piment-oiseau.jpg">
+            </div>
+            <button type="submit" class="bouton-ajouter">Ajouter au tableau +</button>
+            <p id="message-formulaire" class="message-formulaire"></p>
+          </form>
+        </div>
+        <div class="carte-tableau">
+          <div class="entete-tableau">
+            <h3>Liste des variétés suivies</h3>
+            <span id="compteur-varietes" class="compteur-varietes">3 variétés</span>
+          </div>
+          <div class="conteneur-tableau-scroll">
+            <table class="tableau-varietes">
+              <thead>
+                <tr>
+                  <th>Photo</th>
+                  <th>Variété</th>
+                  <th>Force</th>
+                  <th>Germination</th>
+                  <th>Température</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="corps-tableau-varietes">
+                <tr>
+                  <td><img src="./image/Piment_oiseau.jpg" alt="Piment Oiseau" class="miniature-tableau"></td>
+                  <td>Piment Oiseau</td>
+                  <td><span class="badge-intensite">Très fort</span></td>
+                  <td>8 jours</td>
+                  <td>25-28 °C</td>
+                  <td><button type="button" class="bouton-supprimer">Supprimer</button></td>
+                </tr>
+                <tr>
+                  <td><img src="./image/Piment_Habanero.jpg" alt="Piment Habanero" class="miniature-tableau"></td>
+                  <td>Piment Habanero</td>
+                  <td><span class="badge-intensite">Très fort</span></td>
+                  <td>10 jours</td>
+                  <td>26-30 °C</td>
+                  <td><button type="button" class="bouton-supprimer">Supprimer</button></td>
+                </tr>
+                <tr>
+                  <td><img src="./image/piment_doux.jpg" alt="Piment doux" class="miniature-tableau"></td>
+                  <td>Piment doux</td>
+                  <td><span class="badge-intensite">Doux</span></td>
+                  <td>7 jours</td>
+                  <td>22-26 °C</td>
+                  <td><button type="button" class="bouton-supprimer">Supprimer</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="pied-de-page">
+    <div class="grille-pied-de-page">
+      <div class="marque-pied-de-page">
+        <p><strong>Plant Digital Nursery - Pépinière de Piment</strong></p>
+        <p class="copyright">© 2026 Digital Farming School (INPHB &amp; UM6P) - 7 étapes</p>
+      </div>
+      <div class="liens-pied-de-page">
+        <h4>Liens externes &amp; Articles</h4>
+        <ul>
+          <li><a href="#https://agriculteurivoirien.org/Cultiver_le_Piment_en_CI.pdf">CNRA, Bien cultiver le piment en Côte d’Ivoire</a></li>
+          <li><a href="https://www.fao.org/4/T0122F/t0122f06.htm">FAO - Bonnes pratiques en pépinière</a></li>
+          <li><a href="https://www.conservation-nature.fr/plante/capsicum-annuum/">Fiche botanique Capsicum annuum</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src=""></script>
+</body>
+</html>
